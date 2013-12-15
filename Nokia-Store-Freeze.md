@@ -9,3 +9,11 @@ Translator* for **Symbian** and **Nokia N9** starting from the year
 
 Meanwhile, all updates to *The Advanced Online Translator* will be
 provided through the **Nokia Store** until the end of 2013.
+
+The latest *The Advanced Online Translator* version\*:
+- released: ***0.3.0***;
+- available in the **Nokia Store**: ***0.2.0***;
+- submitted to the **Nokia Store**: ***0.3.0*** (should appear 5 to 10
+  days after the submission date).
+
+\* - as of 15.12.2013
