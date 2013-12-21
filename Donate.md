@@ -1,0 +1,20 @@
+You can say *Thank you* for my work by making a donation. Any amount
+will do. You can donate either through PayPal:
+
+- EUR: [![Donate Through PayPal][pp]][PayPal EUR]
+- USD: [![Donate Through PayPal][pp]][PayPal USD]
+
+or through Webmoney (WMID **215928606500**):
+
+- WME: **E176684646729**
+- WMZ: **Z497784579760**
+- WMU: **U163079061368**
+- WMR: **R347562660733**
+
+This will show that my work is appreciated and encourage further
+development.
+
+
+[PayPal EUR]: https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=WDCG9MGFP94UC
+[PayPal USD]: https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=NXJJT93LWWHWY
+[pp]: https://www.paypalobjects.com/en_US/i/btn/btn_donate_SM.gif
