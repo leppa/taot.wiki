@@ -1,7 +1,7 @@
-_Starting from the 1st of January, 2014, **Nokia Store** will stop
-accepting submissions for **Symbian** and **Nokia N9** applications._
-This means that there will be no way to provide any updates or fixes to
-*The Advanced Online Translator* through the **Nokia Store**.
+_Starting from the 1st of January, 2014, **Nokia Store** will [stop
+accepting submissions for **Symbian** and **Nokia N9** applications]
+[nokia]._ This means that there will be no way to provide any updates or
+fixes to *The Advanced Online Translator* through the **Nokia Store**.
 
 This page will contain information on how to update *The Advanced Online
 Translator* for **Symbian** and **Nokia N9** starting from the year
@@ -18,3 +18,6 @@ The latest *The Advanced Online Translator* version\*:
   appear 5 to 10 days after the submission date).
 
 \* - as of 07.01.2014
+
+
+[nokia]: http://developer.nokia.com/Blogs/News/blog/2013/10/04/changes-to-supported-content-types-in-the-nokia-store/
