@@ -6,12 +6,12 @@ Starting from 2014, due to a [Nokia Store Freeze](Nokia-Store-Freeze),
 Version Status
 --------------
 
-The latest **released** version is ***0.3.1***.
+The latest **released** version is ***0.3.2*** ([ChangeLog][]).
 
 The latest version in the **Nokia Store** is ***0.3.1***.
 
-*The Advanced Online Translator* in the **Nokia Store** is ***UP TO
-DATE***.
+*The Advanced Online Translator* in the **Nokia Store** is
+***OUTDATED***.
 
 
 Upgrade Instructions
@@ -77,3 +77,6 @@ If you would like to check for updates in future you can either open
 in software updater by going to *Settings* -> *Applications* -> *Manage
 apllications* -> select a tab on the right and press refresh icon inside
 of *Updates* header.
+
+
+[ChangeLog]: https://github.com/leppa/taot/blob/0.3.2/ChangeLog.md

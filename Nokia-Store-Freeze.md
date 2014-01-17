@@ -4,12 +4,11 @@ accepting submissions for **Symbian** and **Nokia N9** applications]
 fixes to *The Advanced Online Translator* through the **Nokia Store**.
 
 The latest released version of *The Advanced Online Translator* is
-***0.3.1***.
+***0.3.2*** ([ChangeLog][]).
 
 The latest version available in the **Nokia Store** is ***0.3.1***.
 
-*The Advanced Online Translator* in the **Nokia Store** is **UP TO
-DATE**.
+*The Advanced Online Translator* in the **Nokia Store** is **OUTDATED**.
 
 To upgrade *The Advanced Online Translator* you need to follow the
 instructions depending on your operating system:
@@ -22,3 +21,4 @@ instructions depending on your operating system:
 
 
 [nokia]: http://developer.nokia.com/Blogs/News/blog/2013/10/04/changes-to-supported-content-types-in-the-nokia-store/
+[ChangeLog]: https://github.com/leppa/taot/blob/0.3.2/ChangeLog.md
