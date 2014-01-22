@@ -20,7 +20,7 @@ Upgrade Instructions
 ### Simple Installation ###
 
 Just go to
-<https://openrepos.net/content/leppa/advanced-online-translator>,
+<https://openrepos.net/content/leppa/advanced-online-translator-nokia-n9>,
 download the latest `taot_<version>_armel.deb` file from *Application
 versions for Harmattan* section to your phone and install it.
 
