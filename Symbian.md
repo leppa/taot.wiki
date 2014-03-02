@@ -6,12 +6,8 @@ Starting from 2014, due to a [Nokia Store Freeze](Nokia-Store-Freeze),
 Version Status
 --------------
 
-The latest **released** version is ***0.3.2*** ([ChangeLog][]).
-
-The latest version in the **Nokia Store** is ***0.3.1***.
-
-*The Advanced Online Translator* in the **Nokia Store** is
-***OUTDATED***.
+The latest version in the **Nokia Store** is ***0.3.1*** and it is
+***OUTDATED***. You can check the latest version [here][latest].
 
 
 Upgrade Instructions
@@ -52,4 +48,4 @@ notification mechanism to *The Advanced Online Translator* in future.
 the **Opera Mobile Store**. Else, the installation will fail.
 
 
-[ChangeLog]: https://github.com/leppa/taot/blob/0.3.2/ChangeLog.md
+[latest]: https://github.com/leppa/taot/releases/latest
