@@ -1,42 +1,30 @@
 Starting from 2014, due to a [Nokia Store Freeze](Nokia-Store-Freeze),
-*The Advanced Online Translator* will be distributed through
-**[OpenRepos](https://openrepos.net/)**.
+*TAO Translator* is distributed through **[OpenRepos.net][]**.
 
 
 Version Status
 --------------
 
-The latest version in the **Nokia Store** is ***0.3.1*** and it is
-***OUTDATED***. You can check the latest version [here][latest].
+*TAO Translator* in the **Nokia Store** is ***OUTDATED***. There were [a
+lot of changes][ChangeLog] since version ***0.3.1***, so it is highly
+recommended to upgrade.
 
 
 Upgrade Instructions
 --------------------
 
-### Simple Installation ###
-
-Just go to
-<https://openrepos.net/content/leppa/tao-translator-nokia-n9>,
-download the latest `taot_<version>_armel.deb` file from *Application
-versions for Harmattan* section to your phone and install it.
-
-You won't get update notifications if you install this way, so you'll
-have to check for updates by visiting **OpenRepos** from time to time.
-If you'd like to get the notifications, please, use instructions in the
-**Advanced Installation** section.
-
 **NOTE**: If you installed *The Advanced Online Translator* from the
-**Nokia Store**, you need to remove it before installing version from
-**OpenRepos** (you won't lose your settings).
+**Nokia Store**, it is higly recommended to remove it before proceeding
+with these instructions.
 
 
-### Advanced Installation ###
+### Recommended Installation ###
 
-By installing *The Advanced Online Translator* this way you will get
-update notifications when a new version comes out. You will also be able
-to update it using built in software updater of your **Nokia N9**.
+By installing *TAO Translator* this way you will get update
+notifications when new version comes out. You will also be able to
+update it using built in software updater of your **Nokia N9**.
 
-To install *The Advanced Online Translator* follow these steps:
+To install *TAO Translator* follow these steps:
 
   1. Go to <https://openrepos.net/content/basil/warehouse> and download
      the latest `warehouse_<version>_armel.deb` file to your **Nokia
@@ -55,16 +43,15 @@ To install *The Advanced Online Translator* follow these steps:
 
      ![warehouse2](n9/warehouse3.png).
 
-  5. Select *The Advanced Online Translator* from the list and press
-     **Enable repository** button. This will enable installation of *The
-     Advanced Online Translator* from **OpenRepos**.
+  5. Select *TAO Translator* from the list and press **Enable
+     repository** button. This will enable installation of *TAO
+     Translator* from **OpenRepos**.
 
      ![warehouse3](n9/warehouse4.png).
 
-  6. If repository was successfully enabled, press **Re-Install**
-     button. This will remove *The Advanced Online Translator* which was
-     installed from the **Nokia Store** and install the latest version
-     from **OpenRepos**.
+  6. If repository was successfully enabled, press **Install** button.
+     This will install the latest version of *TAO Translator* from
+     **OpenRepos**.
 
      ![warehouse4](n9/warehouse5.png).
 
@@ -75,4 +62,19 @@ apllications* -> select a tab on the right and press refresh icon inside
 of *Updates* header.
 
 
-[latest]: https://github.com/leppa/taot/releases/latest
+### Simple Installation ###
+
+Just go to
+<https://openrepos.net/content/leppa/tao-translator-nokia-n9>,
+download the latest `taot_<version>_armel.deb` file from *Application
+versions* list to your phone and install it.
+
+You won't get automatic update notifications if you install *TAO
+Translator* this way, but there is **Check for Updates** feature in the
+application. You'll have to run it manually from time to time. If you'd
+like to get automatic update notifications, please, follow the
+**Recommended Installation** instructions.
+
+
+[OpenRepos.net]: https://openrepos.net/
+[ChangeLog]: https://github.com/leppa/taot/blob/stable/ChangeLog.md
