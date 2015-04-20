@@ -4,7 +4,7 @@ will do. You can donate either through PayPal:
 - EUR: [![Donate Through PayPal][pp]][PayPal EUR]
 - USD: [![Donate Through PayPal][pp]][PayPal USD]
 
-or through Webmoney (WMID **215928606500**):
+or through WebMoney (WMID [**215928606500**][WMID]):
 
 - WME: **E176684646729**
 - WMZ: **Z497784579760**
@@ -18,3 +18,4 @@ development.
 [PayPal EUR]: https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=WDCG9MGFP94UC
 [PayPal USD]: https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=NXJJT93LWWHWY
 [pp]: https://www.paypalobjects.com/en_US/i/btn/btn_donate_SM.gif
+[WMID]: https://passport.wmtransfer.com/asp/certview.asp?wmid=215928606500
