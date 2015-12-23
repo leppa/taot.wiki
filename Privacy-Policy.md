@@ -42,6 +42,7 @@ When minimal analytics option is selected, no information that may be considered
 | *Translate* buton is pressed | Selected translation service, source and target language, length of the source text | X |  |  | no |
 | Error message is displayed | Error message, translation service, source and target language, length of the source text | X | X |  | no |
 | Application close | --- | X |  |  | yes |
+| Check for Updates (Nokia N9 and Symbian only) | --- | X |  |  | yes |
 | Application is invoked through sharing text (BlackBerry 10 only) | --- | X |  |  | yes |
 
 \* - non-queued events are sent immediately as they occur. Queued events, on the other hand, are delayed and sent together with the first non-queued event.
@@ -50,4 +51,4 @@ In addition to this Privacy Policy, you can consult End User Information section
 
 ***
 
-This Privacy Policy was last updated on *18.11.2015* and is subject to change without prior notice.
+This Privacy Policy was last updated on *23.12.2015* and is subject to change without prior notice.
