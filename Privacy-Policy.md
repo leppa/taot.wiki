@@ -34,21 +34,24 @@ The following information can be sent:
 
 When minimal analytics option is selected, no information that may be considered "sensitive" is sent. The table below provides more details about what events are sent when different options are selected.
 
-| Event | Additional information | Full analytics | Error reporting only | Minimal analytics | Queued* |
+| Event | Additional information | Full analytics | Error reporting only | Minimal analytics | Queued¹ |
 |-------|------------------------|:--------------:|:--------------------:|:-----------------:|:-------:|
 | First start after initial installation | --- | X | X | X | no |
 | First start after updating | Last known application version before the upgrade | X | X | X | no |
 | Application start | --- | X |  |  | yes |
 | *Translate* buton is pressed | Selected translation service, source and target language, length of the source text | X |  |  | no |
+| Keep Alive² | Sent no more than once a day and only if at least one translation was performed |  | X | X | no |
 | Error message is displayed | Error message, translation service, source and target language, length of the source text | X | X |  | no |
 | Application close | --- | X |  |  | yes |
-| Check for Updates (Nokia N9 and Symbian only) | --- | X |  |  | yes |
+| Check for Updates (Nokia N9 and Symbian only)³ | --- | X |  |  | yes |
 | Application is invoked through sharing text (BlackBerry 10 only) | --- | X |  |  | yes |
 
-\* - non-queued events are sent immediately as they occur. Queued events, on the other hand, are delayed and sent together with the first non-queued event.
+¹ - non-queued events are sent immediately as they occur. Queued events, on the other hand, are delayed and sent together with the first non-queued event.  
+² - starting from v1.3.4.  
+³ - starting from v1.3.1.
 
 In addition to this Privacy Policy, you can consult End User Information section of [Amplitude Analytics Privacy Policy](https://amplitude.com/privacy) to see how they deal with the data that we send to them.
 
 ***
 
-This Privacy Policy was last updated on *23.12.2015* and is subject to change without prior notice.
+This Privacy Policy was last updated on *25.11.2016* and is subject to change without prior notice.
